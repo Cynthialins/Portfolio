@@ -61,7 +61,9 @@ An interactive Power BI dashboard developed to analyze customer support operatio
 
 **Project development:** Based on a practical class by Hashtag Treinamentos, taught by Alon Pinheiro. The original exercise was expanded with a calendar dimension, additional DAX measures, demographic analyses and a four-page interactive report.
 
-**Reference:** [Power BI course — Hashtag Treinamentos](https://www.youtube.com/watch?v=7cUrsltJbEI)
+**Video lesson:** [Curso Básico de Power BI 2026 — Hashtag Treinamentos](https://www.youtube.com/watch?v=7cUrsltJbEI)
+
+**Course page:** [Power BI — Hashtag Treinamentos](https://www.hashtagtreinamentos.com/curso-power-bi)
 
 **[View project documentation (Portuguese)](02-analise-atendimentos-sac/README.md)**
 
