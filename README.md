@@ -42,6 +42,29 @@ I also have professional experience in administrative and financial operations, 
 - Data Scientist Training – Data Science Academy (In Progress)
 - Additional studies in Python, SQL, databases, and data technologies.
 
+## Featured Projects
+
+### 02 — Customer Support Service Analysis (SAC)
+
+An interactive Power BI dashboard developed to analyze customer support operations, identify recurring issues, and understand service performance and customer profiles.
+
+![SAC Dashboard Overview](02-analise-atendimentos-sac/Imagens/01-visao-geral.png)
+
+**Key analyses:**
+- Monthly volume of customer support requests.
+- Average response time and service duration.
+- Cancellation rates.
+- Most frequent issues and support agent performance.
+- Customer profile analysis by age group and sex.
+
+**Tools & skills:** Power BI Desktop, Power Query, DAX, dimensional modeling (Star Schema), data visualization and interactive dashboards.
+
+**Project development:** Based on a practical class by Hashtag Treinamentos, taught by Alon Pinheiro. The original exercise was expanded with a calendar dimension, additional DAX measures, demographic analyses and a four-page interactive report.
+
+**Reference:** [Power BI course — Hashtag Treinamentos](https://www.youtube.com/watch?v=7cUrsltJbEI)
+
+**[View project documentation (Portuguese)](02-analise-atendimentos-sac/README.md)**
+
 ## 🎯 Career Objective
 
 To pursue opportunities in Data Analytics, Business Intelligence, and Data Science, applying technical knowledge, analytical thinking, and business experience to solve problems and support decision-making.
